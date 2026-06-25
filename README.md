@@ -47,7 +47,7 @@ Deschide `http://localhost:8000/docs`
 ## Exemplu response
 ```json
 {
-  "risk_score": 0.42,
+  "risk_score": 0.21,
   "risk_category": "MEDIUM"
 }
 ```
