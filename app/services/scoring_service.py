@@ -1,4 +1,4 @@
-#Importarea claselor din fisierul models.py
+#Importing classes from the models.py file
 from app.models import LoanRequest, RiskResponse
 def calculate_risk(data: LoanRequest) -> RiskResponse:
     loan_to_income = data.loan_amount/data.income #loan amount/income ratio
