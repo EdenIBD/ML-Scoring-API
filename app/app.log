@@ -1,0 +1,61 @@
+2026-06-24 03:47:52,703 - INFO - Request received:
+age: 76,
+income: 1000,
+credit score: 850,
+loan amount: 1000
+2026-06-24 03:47:52,704 - ERROR - Something went wrong
+2026-06-24 03:49:14,873 - INFO - Request received:
+age: 19,
+income: 1000,
+credit score: 310,
+loan amount: 450000
+2026-06-24 03:49:14,874 - ERROR - Something went wrong
+2026-06-24 03:52:55,449 - INFO - Request received:
+age: 19,
+income: 1000,
+credit score: 310,
+loan amount: 450000
+2026-06-24 03:52:55,450 - ERROR - Something went wrong
+2026-06-24 13:27:23,221 - INFO - Request received:
+age: 20,
+income: 10000,
+credit score: 650,
+loan amount: 150000
+2026-06-24 13:27:23,222 - ERROR - Something went wrong
+2026-06-24 13:27:46,901 - INFO - Request received:
+age: 20,
+income: 50000,
+credit score: 650,
+loan amount: 150000
+2026-06-24 13:27:46,904 - ERROR - Something went wrong
+2026-06-24 15:48:37,999 - INFO - Request received:
+age: 35,
+income: 50000,
+credit score: 680,
+loan amount: 10000
+2026-06-24 15:48:38,003 - ERROR - Something went wrong
+2026-06-25 18:39:00,669 - INFO - Request received:
+age: 18,
+income: 1000,
+credit score: 300,
+loan amount: 1000
+2026-06-26 14:40:31,835 - INFO - Request received:
+age: 18,
+income: 1000,
+credit score: 600,
+loan amount: 1000
+2026-06-26 14:44:43,681 - INFO - Request received:
+age: 18,
+income: 1000,
+credit score: 600,
+loan amount: 1000
+2026-06-26 14:48:01,560 - INFO - Request received:
+age: 18,
+income: 1000,
+credit score: 300,
+loan amount: 1000
+2026-06-28 19:42:32,211 - INFO - Request received:
+age: 18,
+income: 1000,
+credit score: 300,
+loan amount: 1000
